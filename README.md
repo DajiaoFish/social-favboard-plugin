@@ -9,9 +9,7 @@ English | [简体中文](#中文说明)
 > Without the extension, the plugin stays empty and no card ever appears.
 > Get the extension: [DajiaoFish/Social-favboard](https://github.com/DajiaoFish/Social-favboard)
 
-<p align="center">
-  <img src="docs/architecture.svg" alt="How the two halves fit together" width="100%">
-</p>
+![How the two halves fit together](docs/architecture.svg)
 
 ## What it does
 
@@ -24,23 +22,27 @@ English | [简体中文](#中文说明)
 
 It does not transcribe videos, does not upload anything, and never touches your login state.
 
-<p align="center">
-  <img src="docs/preview.png" alt="Keyword grouping on the board" width="100%">
-</p>
+![Keyword grouping on the board](docs/preview.png)
 
-<p align="center">
-  <img src="docs/preview-2.jpg" alt="Hundreds of cards filling the board" width="100%">
-</p>
+![Hundreds of cards filling the board](docs/preview-2.jpg)
 
 ## Requirements
 
 | | |
 | --- | --- |
-| Obsidian | **desktop** 1.4.0+ — mobile is not supported |
+| Obsidian | **desktop** 1.4.0+ — the plugin doesn't run on mobile, but the board still opens there (see below) |
 | Browser | Chromium 111+ (Edge / Chrome / Brave / Vivaldi) |
 | Extension | **mandatory** → [Social-favboard](https://github.com/DajiaoFish/Social-favboard) |
 
-Desktop only: the plugin opens a local port through Node's `http` module, which mobile Obsidian doesn't provide.
+Desktop only for *collecting*: the plugin opens a local port through Node's `http` module, which mobile Obsidian doesn't provide.
+
+## On mobile
+
+The plugin doesn't run on mobile, and it isn't going to — collecting needs both a desktop Chromium browser and a local port.
+
+**Viewing and rearranging are fine, though.** Cards go into an ordinary `.canvas` file and the covers sit in your vault as plain images, so once the vault syncs (Obsidian Sync, iCloud, Syncthing, whatever you use) the same board opens on your phone: pan, zoom, drag cards, and tap a card's link — it opens the original video in your browser, the same as on desktop. Nothing extra is needed, because a card is just text with a link in it.
+
+What you can't do on mobile is collect. New cards only ever come from your computer.
 
 ## Install
 
@@ -109,23 +111,27 @@ MIT © 2026 DajiaoFish
 
 不做视频转文字，不上传任何内容，不碰你的平台登录态。
 
-<p align="center">
-  <img src="docs/preview-3.png" alt="手动拖拽、连线，散卡围绕主题铺开" width="100%">
-</p>
+![手动拖拽、连线，散卡围绕主题铺开](docs/preview-3.png)
 
-<p align="center">
-  <img src="docs/preview-4.png" alt="同一块板当素材墙、moodboard 用" width="100%">
-</p>
+![同一块板当素材墙、moodboard 用](docs/preview-4.png)
 
 ### 前置要求
 
 | | |
 | --- | --- |
-| Obsidian | **桌面版** 1.4.0+，移动端不支持 |
+| Obsidian | **桌面版** 1.4.0+（插件在手机上跑不起来，但白板照样能打开看，见下文） |
 | 浏览器 | Chromium 111+（Edge / Chrome / Brave / Vivaldi） |
 | 扩展 | **必须安装** → [Social-favboard](https://github.com/DajiaoFish/Social-favboard) |
 
-只支持桌面版的原因：插件要用 Node 的 `http` 模块起本地端口，移动端 Obsidian 没有这个能力。
+只支持桌面版说的是**抓取**：插件要用 Node 的 `http` 模块起本地端口，移动端 Obsidian 没有这个能力。
+
+### 手机端：不能抓取，但能看
+
+插件在手机上不运行，抓取这件事只能在电脑上做——扩展要桌面版 Chromium 浏览器，插件要本地端口，两个条件手机都满足不了。
+
+**但看板和整理是没问题的。** 卡片写进的是普通的 `.canvas` 文件，封面是 vault 里的普通图片；vault 同步过去之后（Obsidian Sync、iCloud、Syncthing，用哪个都行），同一个白板在手机上能打开：缩放、拖动、挪位置都行，点卡片上那句「▶ 打开原视频」，会用手机浏览器打开原视频，和电脑上一样。不需要任何额外插件，因为一张卡片本质就是一段带链接的文字。
+
+手机上做不到的只有一件事：采集。新卡片只会从你的电脑上来。
 
 ### 安装
 
