@@ -1,0 +1,153 @@
+# Social Favboard
+
+Turn Douyin / Bilibili / Xiaohongshu favorites into cover cards on an Obsidian Canvas board.
+
+English | [简体中文](#中文说明)
+
+> **This plugin is only half of the tool — it receives, it never fetches.**
+> It needs the **Social Favboard browser extension**, which reads your favorites page while you scroll normally.
+> Without the extension, the plugin stays empty and no card ever appears.
+> Get the extension: [DajiaoFish/Social-favboard](https://github.com/DajiaoFish/Social-favboard)
+
+## What it does
+
+- Listens on `127.0.0.1` (ports 27123–27128) for the browser extension
+- Downloads each cover and writes a card: cover, title, author, duration, date saved, original link
+- Lays cards out on a Canvas board in a grid with no overlaps
+- Optionally sorts them: keyword rules drop cards into named group frames
+- Skips items you already collected (dedupe)
+- Follows your Obsidian language — English or 简体中文
+
+It does not transcribe videos, does not upload anything, and never touches your login state.
+
+## Requirements
+
+| | |
+| --- | --- |
+| Obsidian | **desktop** 1.4.0+ — mobile is not supported |
+| Browser | Chromium 111+ (Edge / Chrome / Brave / Vivaldi) |
+| Extension | **mandatory** → [Social-favboard](https://github.com/DajiaoFish/Social-favboard) |
+
+Desktop only: the plugin opens a local port through Node's `http` module, which mobile Obsidian doesn't provide.
+
+## Install
+
+**After the community review:** Settings → Community plugins → Browse → search "Social Favboard".
+
+**Manual:**
+
+1. Create `<your vault>/.obsidian/plugins/social-favboard/`
+2. Put `main.js`, `manifest.json`, `styles.css` inside — flat, no extra folder level
+3. Restart Obsidian → Settings → Community plugins → turn off Restricted mode
+4. Enable **Social Favboard**; a film icon appears in the left ribbon
+
+Then install the browser extension — the two halves only work as a pair.
+
+## First run
+
+1. Settings → Social Favboard → **Default board**: a vault-relative path such as `Cards/favorites.canvas`. The board must already exist; the plugin never creates it.
+2. Open your favorites page in the browser and scroll. Cards appear as you go.
+
+## Settings worth knowing
+
+| Setting | What it does |
+| --- | --- |
+| Connection | Whether the extension has paired; restart the receiving port here |
+| Pending queue | Write now, clear the queue, or auto-write new items as they arrive |
+| Default board | Target `.canvas`, vault-relative path |
+| Cover folder | Where covers go, default `video-covers` |
+| Items per sync | Default 30; the rest waits in the queue |
+| Card width / per row / gaps | The layout grid |
+| Duplicate records | Skip already-collected items; rebuild or clear the record |
+| Classification types | Your own topics, each with a name and a colour |
+
+## Optional: the Librarian skill
+
+The plugin's built-in sorting is keyword matching. If you want cards grouped by meaning rather than by words, there's a companion skill, `social-favboard-Librarian`, in the [main repository](https://github.com/DajiaoFish/Social-favboard/tree/main/social-favboard-Librarian) — hand it to an agent that supports skills, and it reads the board, works out the hierarchy, and writes a re-arranged `.canvas` back.
+
+Bring that file in through **Skill output file** in settings. Keyword rules and the skill are both optional; dragging cards yourself works fine too.
+
+## Privacy
+
+Both halves run on your machine. Data travels from your browser to Obsidian over a loopback port (`127.0.0.1`); the extension only reads responses the page already loaded and sends no requests of its own. Nothing goes to a server, and the plugin holds no account or login state for any platform.
+
+## License
+
+MIT © 2026 DajiaoFish
+
+---
+
+## 中文说明
+
+把抖音「喜欢 / 收藏」、B站收藏夹、小红书「收藏 / 赞过」整理成 Obsidian 白板上的封面卡片。
+
+> **这个插件只是一半——它只负责接收，不负责抓取。**
+> 必须配合 **Social Favboard 浏览器扩展**使用，扩展负责在你正常往下滑的时候读收藏页。
+> 只装插件、不装扩展，白板上永远不会出现任何卡片。
+> 扩展地址：[DajiaoFish/Social-favboard](https://github.com/DajiaoFish/Social-favboard)
+
+### 它做什么
+
+- 在 `127.0.0.1` 的 27123–27128 端口等浏览器扩展连进来
+- 下载封面，写出一张卡片：封面、标题、作者、时长、收录日期、原帖链接
+- 把卡片铺在白板上，网格排布、互不重叠
+- 想省事的话可以按关键词规则，让卡片自动落进对应分组框
+- 收过的内容自动跳过（去重）
+- 界面跟随 Obsidian 语言，中英文自动切换
+
+不做视频转文字，不上传任何内容，不碰你的平台登录态。
+
+### 前置要求
+
+| | |
+| --- | --- |
+| Obsidian | **桌面版** 1.4.0+，移动端不支持 |
+| 浏览器 | Chromium 111+（Edge / Chrome / Brave / Vivaldi） |
+| 扩展 | **必须安装** → [Social-favboard](https://github.com/DajiaoFish/Social-favboard) |
+
+只支持桌面版的原因：插件要用 Node 的 `http` 模块起本地端口，移动端 Obsidian 没有这个能力。
+
+### 安装
+
+**社区插件审核通过后：** 设置 → 第三方插件 → 浏览 → 搜索 "Social Favboard"。
+
+**手动安装：**
+
+1. 建好 `<你的 vault>/.obsidian/plugins/social-favboard/`
+2. 把 `main.js`、`manifest.json`、`styles.css` 放进去，**不要多套一层文件夹**
+3. 重开 Obsidian → 设置 → 第三方插件 → 关闭「安全模式」
+4. 打开 **Social Favboard** 开关，左侧栏出现胶片图标
+
+然后按主仓库的教程装浏览器扩展——两边必须配套。
+
+### 第一次用
+
+1. 设置 → Social Favboard → **默认写入白板**：填相对 vault 的路径，比如 `卡片/我的收藏.canvas`。这个白板文件必须**已经存在**，插件不会帮你创建。
+2. 浏览器打开收藏页，正常往下滑，卡片会陆续出现。
+
+### 主要设置项
+
+| 设置项 | 说明 |
+| --- | --- |
+| 连接状态 | 扩展是否已配对，可以在这里重启接收端口 |
+| 待写入队列 | 立即写入、清空队列，或让新采集的内容自动写入 |
+| 默认写入白板 | 目标 `.canvas`，填相对 vault 的路径 |
+| 封面目录 | 封面存哪，默认 `video-covers` |
+| 单次同步上限 | 默认 30，超出的留在队列下次继续 |
+| 卡片宽度 / 每行数 / 间距 | 控制网格排布 |
+| 去重记录 | 跳过收过的内容，可从白板重建或清空记录 |
+| 分类类型 | 自建主题，每个主题一个名字一种颜色 |
+
+### 可选：配合 Librarian Skill
+
+插件自带的分类是关键词匹配。想让卡片按语义而不是按字面归类，主仓库里有一份 `social-favboard-Librarian` Skill（[目录在这里](https://github.com/DajiaoFish/Social-favboard/tree/main/social-favboard-Librarian)）。交给支持 Skill 的 Agent 后，它会读白板、算出层级，再写一份重排好的 `.canvas`。
+
+回到插件设置里，通过 **Skill 输出文件**把那份文件导进来就行。关键词规则和 Skill 都是可选的，全部自己拖也完全能正常用。
+
+### 隐私
+
+两个部件都在你自己电脑上跑。数据从浏览器走回环端口（`127.0.0.1`）到你本机的 Obsidian；扩展只读取页面自己已经加载出来的响应，不额外发请求。没有任何服务器参与，插件也不保存任何平台的账号或登录态。
+
+### 许可
+
+MIT © 2026 DajiaoFish
