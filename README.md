@@ -9,6 +9,10 @@ English | [简体中文](#中文说明)
 > Without the extension, the plugin stays empty and no card ever appears.
 > Get the extension: [DajiaoFish/Social-favboard](https://github.com/DajiaoFish/Social-favboard)
 
+<p align="center">
+  <img src="docs/architecture.svg" alt="How the two halves fit together" width="100%">
+</p>
+
 ## What it does
 
 - Listens on `127.0.0.1` (ports 27123–27128) for the browser extension
@@ -19,6 +23,14 @@ English | [简体中文](#中文说明)
 - Follows your Obsidian language — English or 简体中文
 
 It does not transcribe videos, does not upload anything, and never touches your login state.
+
+<p align="center">
+  <img src="docs/preview.png" alt="Keyword grouping on the board" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/preview-2.jpg" alt="Hundreds of cards filling the board" width="100%">
+</p>
 
 ## Requirements
 
@@ -96,6 +108,14 @@ MIT © 2026 DajiaoFish
 - 界面跟随 Obsidian 语言，中英文自动切换
 
 不做视频转文字，不上传任何内容，不碰你的平台登录态。
+
+<p align="center">
+  <img src="docs/preview-3.png" alt="手动拖拽、连线，散卡围绕主题铺开" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/preview-4.png" alt="同一块板当素材墙、moodboard 用" width="100%">
+</p>
 
 ### 前置要求
 
