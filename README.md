@@ -22,9 +22,21 @@ English | [简体中文](#中文说明)
 
 It does not transcribe videos, does not upload anything, and never touches your login state.
 
+**Keyword auto-grouping** — cards land straight into their group frames, and the frames grow taller when they need to:
+
 ![Keyword grouping on the board](docs/preview.png)
 
+**The volume** — hundreds of cards filling the board with zero overlaps:
+
 ![Hundreds of cards filling the board](docs/preview-2.jpg)
+
+**Manual mode stays tidy too** — loose cards connected around a topic; dragging and linking are all yours:
+
+![Loose cards connected around a topic](docs/preview-3.png)
+
+**The same board doubles as a moodboard** — screenshots, articles and app references mixed together:
+
+![Screenshots, articles and app references on one board](docs/preview-4.png)
 
 ## Requirements
 
@@ -111,9 +123,21 @@ MIT © 2026 DajiaoFish
 
 不做视频转文字，不上传任何内容，不碰你的平台登录态。
 
-![手动拖拽、连线，散卡围绕主题铺开](docs/preview-3.png)
+**按关键词自动分类**——卡片直接落进对应分组框，框不够高会自己变高：
 
-![同一块板当素材墙、moodboard 用](docs/preview-4.png)
+![按关键词自动分组](docs/preview.png)
+
+**刷出来的量**——几百张卡片铺满白板，互相之间零重叠：
+
+![几百张卡片铺满白板](docs/preview-2.jpg)
+
+**手动模式也不乱**——散卡围绕主题连线，拖动、连接全凭你：
+
+![散卡围绕主题连线](docs/preview-3.png)
+
+**同一块板还能当灵感 moodboard 用**——截图、文章、App 参考混排：
+
+![截图、文章、App 参考混排](docs/preview-4.png)
 
 ### 前置要求
 
