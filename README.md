@@ -4,6 +4,8 @@ English | [简体中文](#中文说明)
 
 **No more copying links one at a time.** Import your Douyin / Bilibili / Xiaohongshu favorites in bulk — the whole list at once — as cover cards on an Obsidian Canvas board. Then drag them around freely: an inspiration library, a wall of raw material, a mind map, whatever the board turns into.
 
+Stay in control of the videos you have saved: they sit on a 2D plane where you can drag them anywhere, sort them into categories and group them however you like — as freely as moving photos around on your desktop — until the collection becomes a video mind map that is entirely your own. Import Douyin, Bilibili and Xiaohongshu favorites in bulk as cover cards onto an Obsidian Canvas board. Arrange cards in a non-overlapping grid with covers and metadata, apply keyword auto-grouping and deduplication, and receive favorites via the companion browser extension.
+
 > **This plugin is only half of the tool — it receives, it never fetches.**
 > It needs the **Social Favboard browser extension**, which reads your favorites page while you scroll normally.
 > Without the extension, the plugin stays empty and no card ever appears.
@@ -106,6 +108,8 @@ MIT © 2026 DajiaoFish
 ## 中文说明
 
 **无需手动逐条粘贴链接。** 抖音「喜欢 / 收藏」、B站收藏夹、小红书「收藏 / 赞过」整批导进 Obsidian 白板，变成一张张封面卡片——然后随便拖、随便连，搭成自己的灵感库、一面素材墙，或者一张思维导图。
+
+在二维平面上控制你的收藏视频像拖动桌面上的照片那样随意移动、分类、分组，搭出你自己的视频思维导图。收藏夹画板：把社交媒体的喜欢与收藏（抖音 / B站 / 小红书）整理成白板卡片。浏览器旁路记录视频封面文本信息。
 
 > **这个插件只是一半——它只负责接收，不负责抓取。**
 > 必须配合 **Social Favboard 浏览器扩展**使用，扩展负责在你正常往下滑的时候读收藏页。
