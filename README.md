@@ -2,7 +2,9 @@
 
 English | [简体中文](#中文说明)
 
-**No more copying links one at a time.** Import your likes and favorites from YouTube, TikTok, X, Douyin, Bilibili and Xiaohongshu in bulk — the whole list at once — as cover cards on an Obsidian Canvas board. Then drag them around freely: an inspiration library, a wall of raw material, a mind map, whatever the board turns into.
+**No more copying links one at a time.** Your likes and favorites from YouTube, TikTok, X, Douyin, Bilibili and Xiaohongshu are written straight onto an Obsidian Canvas board: content from different platforms shares one 2D plane, where you can place it, connect it, sort it into categories, link it and group it however you like. The whole list arrives as cover cards — then drag them around, connect them up, and build your own inspiration library, a wall of raw material, or a mind map.
+
+(It works together with the browser extension: install **Social Favboard** from the Microsoft Edge Add-ons store, or load the same package manually in Chrome, Brave, Vivaldi and other Chromium browsers — steps are on the [extension page](https://github.com/DajiaoFish/Social-favboard).)
 
 Stay in control of the videos you have saved: they sit on a 2D plane where you can drag them anywhere, sort them into categories and group them however you like — as freely as moving photos around on your desktop — until the collection becomes a video mind map that is entirely your own. Import likes and favorites from YouTube, TikTok, X, Douyin, Bilibili and Xiaohongshu in bulk as cover cards onto an Obsidian Canvas board. Arrange cards in a non-overlapping grid with covers and metadata, apply keyword auto-grouping and deduplication, and receive favorites via the companion browser extension.
 
@@ -107,7 +109,9 @@ MIT © 2026 DajiaoFish
 
 ## 中文说明
 
-**无需手动逐条粘贴链接。** 油管、TikTok、X、抖音、B站、小红书这些平台的点赞和收藏，整批导进 Obsidian 白板，变成一张张封面卡片——然后随便拖、随便连，搭成自己的灵感库、一面素材墙，或者一张思维导图。
+**无需手动逐条粘贴链接。** 油管、TikTok、X、抖音、B站、小红书这些平台的点赞和收藏，跨平台写进 Obsidian 白板，不同平台的不同内容可以在同一个二维平面上摆放、连接、分类、连线、分组。整批导进 Obsidian 白板，变成一张张封面卡片——然后随便拖、随便连，搭成自己的灵感库、一面素材墙，或者一张思维导图。
+
+（搭配浏览器扩展使用：Edge 在加载项商店搜 **Social Favboard** 直接安装；Chrome、Brave、Vivaldi 等其他 Chromium 浏览器用同一份扩展包，手动加载解压后的文件夹即可，步骤见[扩展主页](https://github.com/DajiaoFish/Social-favboard)。）
 
 在二维平面上控制你的收藏视频像拖动桌面上的照片那样随意移动、分类、分组，搭出你自己的视频思维导图。收藏夹画板：把油管、TikTok、X、抖音、B站、小红书这些平台的点赞和收藏，整批整理成白板卡片。浏览器旁路记录视频封面文本信息。
 
