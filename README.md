@@ -83,7 +83,7 @@ Then install the browser extension — the two halves only work as a pair.
 | Setting | What it does |
 | --- | --- |
 | Connection | Whether the extension has paired; restart the receiving port here |
-| Pending queue | Write now, clear the queue, or auto-write new items as they arrive |
+| Collected / Unwritten board queue | Each tab shows the latest 3 items; Refresh resyncs the list from the extension, Write now writes up to 50 per click, Clear queue resets the run, or auto-write new items as they arrive |
 | Default board | Target `.canvas`, vault-relative path |
 | Cover folder | Where covers go, default `video-covers` |
 | Items per sync | Default 30; the rest waits in the queue |
@@ -188,7 +188,7 @@ MIT © 2026 DajiaoFish
 | 设置项 | 说明 |
 | --- | --- |
 | 连接状态 | 扩展是否已配对，可以在这里重启接收端口 |
-| 待写入队列 | 立即写入、清空队列，或让新采集的内容自动写入 |
+| 已采集 / 未写入白板队列 | 两个页签各显示最新 3 条；刷新可重新同步扩展的采集清单，立即写入每批最多 50 条，清空队列重置本次采集，或让新采集的内容自动写入 |
 | 默认写入白板 | 目标 `.canvas`，填相对 vault 的路径 |
 | 封面目录 | 封面存哪，默认 `video-covers` |
 | 单次同步上限 | 默认 30，超出的留在队列下次继续 |
