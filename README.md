@@ -1,4 +1,11 @@
-# Social Favboard
+<h1 align="center">Social Favboard</h1>
+
+<p align="center">
+  <a href="https://github.com/DajiaoFish/social-favboard-plugin/releases/latest"><img src="https://img.shields.io/github/v/release/DajiaoFish/social-favboard-plugin?label=release&color=e05d44" alt="release"></a>
+  <img src="https://img.shields.io/badge/Obsidian-1.4.0%2B-8A2BE2?logo=obsidian&logoColor=white" alt="Obsidian plugin">
+  <img src="https://img.shields.io/github/stars/DajiaoFish/social-favboard-plugin?label=stars&color=fe7d37" alt="stars">
+  <img src="https://img.shields.io/github/license/DajiaoFish/social-favboard-plugin?label=license&color=lightgrey" alt="license">
+</p>
 
 English | [简体中文](#中文说明)
 
