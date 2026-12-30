@@ -1,4 +1,4 @@
-<h1 align="center">Social Favboard</h1>
+<h1 align="center">Social-favboard</h1>
 
 <p align="center">
   <a href="https://github.com/DajiaoFish/social-favboard-plugin/releases/latest"><img src="https://img.shields.io/github/v/release/DajiaoFish/social-favboard-plugin?label=release&color=e05d44" alt="release"></a>
@@ -11,12 +11,12 @@ English | [简体中文](#中文说明)
 
 **No more copying links one at a time.** The videos and posts you've liked or saved on YouTube, TikTok, X, Douyin, Bilibili and Xiaohongshu are written straight onto an Obsidian Canvas board: content from different platforms shares one 2D plane, where you can place it, connect it, sort it into categories, link it and group it however you like. The whole list arrives as cover cards — then drag them around, connect them up, and build your own inspiration library, a wall of raw material, or a mind map. Tap a card and it opens the original video — or the original post — and you're watching it.
 
-(It works together with the browser extension: install **Social Favboard** from the Microsoft Edge Add-ons store, or load the same package manually in Chrome, Brave, Vivaldi and other Chromium browsers — steps are on the [extension page](https://github.com/DajiaoFish/Social-favboard).)
+(It works together with the browser extension: install **Social-favboard** from the Microsoft Edge Add-ons store, or load the same package manually in Chrome, Brave, Vivaldi and other Chromium browsers — steps are on the [extension page](https://github.com/DajiaoFish/Social-favboard).)
 
 Stay in control of the videos you have saved: they sit on a 2D plane where you can drag them anywhere, sort them into categories and group them however you like — as freely as moving photos around on your desktop — until the collection becomes a video mind map that is entirely your own. Import the videos and posts you've liked or saved on YouTube, TikTok, X, Douyin, Bilibili and Xiaohongshu in bulk as cover cards onto an Obsidian Canvas board. Arrange cards in a non-overlapping grid with covers and metadata, apply keyword auto-grouping and deduplication, and receive favorites via the companion browser extension.
 
 > **This plugin is only half of the tool — it receives, it never fetches.**
-> It needs the **Social Favboard browser extension**, which reads your favorites page while you scroll normally.
+> It needs the **Social-favboard browser extension**, which reads your favorites page while you scroll normally.
 > Without the extension, the plugin stays empty and no card ever appears.
 > Get the extension: [DajiaoFish/Social-favboard](https://github.com/DajiaoFish/Social-favboard)
 
@@ -69,20 +69,20 @@ What you can't do on mobile is collect. New cards only ever come from your compu
 
 ## Install
 
-**After the community review:** Settings → Community plugins → Browse → search "Social Favboard".
+**After the community review:** Settings → Community plugins → Browse → search "Social-favboard".
 
 **Manual:**
 
 1. Create `<your vault>/.obsidian/plugins/social-favboard/`
 2. Put `main.js`, `manifest.json`, `styles.css` inside — flat, no extra folder level
 3. Restart Obsidian → Settings → Community plugins → turn off Restricted mode
-4. Enable **Social Favboard**; a film icon appears in the left ribbon
+4. Enable **Social-favboard**; a film icon appears in the left ribbon
 
 Then install the browser extension — the two halves only work as a pair.
 
 ## First run
 
-1. Settings → Social Favboard → **Default board**: a vault-relative path such as `Cards/favorites.canvas`. The board must already exist; the plugin never creates it.
+1. Settings → Social-favboard → **Default board**: a vault-relative path such as `Cards/favorites.canvas`. The board must already exist; the plugin never creates it.
 2. Open your favorites page in the browser and scroll. Cards appear as you go.
 
 ## Settings worth knowing
@@ -118,12 +118,12 @@ MIT © 2026 DajiaoFish
 
 **无需手动逐条粘贴链接。** 油管、TikTok、X、抖音、B站、小红书这些平台上你点过赞、收藏过的作品，跨平台写进 Obsidian 白板，不同平台的不同内容可以在同一个二维平面上摆放、连接、分类、连线、分组。整批导进 Obsidian 白板，变成一张张封面卡片——然后随便拖、随便连，搭成自己的灵感库、一面素材墙，或者一张思维导图。点一下卡片就跳到原视频／原帖，点开直接看。
 
-（搭配浏览器扩展使用：Edge 在加载项商店搜 **Social Favboard** 直接安装；Chrome、Brave、Vivaldi 等其他 Chromium 浏览器用同一份扩展包，手动加载解压后的文件夹即可，步骤见[扩展主页](https://github.com/DajiaoFish/Social-favboard)。）
+（搭配浏览器扩展使用：Edge 在加载项商店搜 **Social-favboard** 直接安装；Chrome、Brave、Vivaldi 等其他 Chromium 浏览器用同一份扩展包，手动加载解压后的文件夹即可，步骤见[扩展主页](https://github.com/DajiaoFish/Social-favboard)。）
 
 在二维平面上控制你的收藏视频像拖动桌面上的照片那样随意移动、分类、分组，搭出你自己的视频思维导图。收藏夹画板：把油管、TikTok、X、抖音、B站、小红书这些平台上你点过赞、收藏过的作品，整批整理成白板卡片。浏览器旁路记录视频封面文本信息。
 
 > **这个插件只是一半——它只负责接收，不负责抓取。**
-> 必须配合 **Social Favboard 浏览器扩展**使用，扩展负责在你正常往下滑的时候读收藏页。
+> 必须配合 **Social-favboard 浏览器扩展**使用，扩展负责在你正常往下滑的时候读收藏页。
 > 只装插件、不装扩展，白板上永远不会出现任何卡片。
 > 扩展地址：[DajiaoFish/Social-favboard](https://github.com/DajiaoFish/Social-favboard)
 
@@ -174,20 +174,20 @@ MIT © 2026 DajiaoFish
 
 ### 安装
 
-**社区插件审核通过后：** 设置 → 第三方插件 → 浏览 → 搜索 "Social Favboard"。
+**社区插件审核通过后：** 设置 → 第三方插件 → 浏览 → 搜索 "Social-favboard"。
 
 **手动安装：**
 
 1. 建好 `<你的 vault>/.obsidian/plugins/social-favboard/`
 2. 把 `main.js`、`manifest.json`、`styles.css` 放进去，**不要多套一层文件夹**
 3. 重开 Obsidian → 设置 → 第三方插件 → 关闭「安全模式」
-4. 打开 **Social Favboard** 开关，左侧栏出现胶片图标
+4. 打开 **Social-favboard** 开关，左侧栏出现胶片图标
 
 然后按主仓库的教程装浏览器扩展——两边必须配套。
 
 ### 第一次用
 
-1. 设置 → Social Favboard → **默认写入白板**：填相对 vault 的路径，比如 `卡片/我的收藏.canvas`。这个白板文件必须**已经存在**，插件不会帮你创建。
+1. 设置 → Social-favboard → **默认写入白板**：填相对 vault 的路径，比如 `卡片/我的收藏.canvas`。这个白板文件必须**已经存在**，插件不会帮你创建。
 2. 浏览器打开收藏页，正常往下滑，卡片会陆续出现。
 
 ### 主要设置项
